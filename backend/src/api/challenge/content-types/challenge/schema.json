@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "challenges",
+  "info": {
+    "singularName": "challenge",
+    "pluralName": "challenges",
+    "displayName": "Challenge"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "deadline": {
+      "type": "datetime"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": ["Hackathon", "Pitch Call", "Creative Challenge"]
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}

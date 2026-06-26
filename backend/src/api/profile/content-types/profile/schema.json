@@ -1,0 +1,53 @@
+{
+  "kind": "collectionType",
+  "collectionName": "profiles",
+  "info": {
+    "singularName": "profile",
+    "pluralName": "profiles",
+    "displayName": "Profile",
+    "description": "Youth leaders, founders, and creators"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "age": {
+      "type": "integer"
+    },
+    "location": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Public Leadership",
+        "Enterprise",
+        "Creative Economy",
+        "Technology and Innovation",
+        "Community Impact"
+      ]
+    },
+    "oneLineProof": {
+      "type": "string"
+    },
+    "story": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "isTenUnderTwentyFive": {
+      "type": "boolean",
+      "default": false
+    },
+    "socialLinks": {
+      "type": "json"
+    }
+  }
+}
