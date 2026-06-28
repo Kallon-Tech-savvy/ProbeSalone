@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "profiles",
+  "info": {
+    "singularName": "profile",
+    "pluralName": "profiles",
+    "displayName": "Builder Profiles",
+    "description": "Premium profiles for youth leaders and innovators"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "fullName": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "fullName" },
+    "age": { "type": "integer" },
+    "location": { "type": "string" },
+    "category": {
+      "type": "enumeration",
+      "enum": ["Public Leadership", "Enterprise", "Creative Economy", "Technology", "Community Impact"]
+    },
+    "tagline": { "type": "string" },
+    "narrative": { "type": "richtext" },
+    "portrait": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "recognitionType": {
+      "type": "enumeration",
+      "enum": ["10 Under 25", "Youth Council", "Nation Builder"]
+    },
+    "socialLinks": { "type": "json" },
+    "verified": { "type": "boolean", "default": false }
+  }
+}

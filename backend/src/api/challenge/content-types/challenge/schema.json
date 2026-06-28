@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "challenges",
+  "info": {
+    "singularName": "challenge",
+    "pluralName": "challenges",
+    "displayName": "Challenges & Calls",
+    "description": "Hackathons, pitch calls, and creative challenges"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "type": {
+      "type": "enumeration",
+      "enum": ["Hackathon", "Pitch Call", "Creative Challenge"]
+    },
+    "description": { "type": "richtext" },
+    "deadline": { "type": "datetime" },
+    "applyLink": { "type": "string" },
+    "coverImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}
