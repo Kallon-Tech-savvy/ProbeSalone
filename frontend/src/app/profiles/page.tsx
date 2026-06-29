@@ -1,7 +1,7 @@
-import { Navbar } from '@/components/layout/Navbar'
-import { Card, CardContent } from '@/components/ui/card'
-import { Button } from '@/components/ui/button'
+import { Navbar } from '@/components/organisms/Navbar'
+import { Button } from '@/components/atoms/Button'
 import { ArrowUpRight, Filter } from 'lucide-react'
+import Link from 'next/link'
 
 export default function ProfilesPage() {
   return (
@@ -24,7 +24,7 @@ export default function ProfilesPage() {
               <span className="text-xs font-bold uppercase tracking-[0.3em] text-recognition-gold mb-6 block">The Directory</span>
               <h1 className="text-6xl md:text-8xl font-sora font-bold tracking-tighter mb-8">The Builders.</h1>
               <p className="editorial-text text-2xl md:text-3xl text-white/60 leading-relaxed max-w-2xl">
-                A verified index of Sierra Leone's most impactful young leaders, innovators, and creative founders.
+                A verified index of Sierra Leone&apos;s most impactful young leaders, innovators, and creative founders.
               </p>
             </div>
             <div className="flex flex-wrap gap-4 pb-2">
@@ -71,7 +71,7 @@ export default function ProfilesPage() {
                    </div>
                 </div>
                 <p className="editorial-text text-lg text-navy/60 mt-6 line-clamp-2 italic">
-                  "Scaling digital literacy for over 5,000 young girls across the Mano River Union."
+                  &ldquo;Scaling digital literacy for over 5,000 young girls across the Mano River Union.&rdquo;
                 </p>
               </div>
             ))}
@@ -90,7 +90,7 @@ export default function ProfilesPage() {
         <div className="max-w-screen-2xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between gap-12">
            <div className="text-center md:text-left">
               <h2 className="text-3xl md:text-5xl font-sora font-bold text-navy mb-4 tracking-tighter">Follow the Builders.</h2>
-              <p className="editorial-text text-xl text-navy/60">Get monthly updates on Sierra Leone's rising stars.</p>
+              <p className="editorial-text text-xl text-navy/60">Get monthly updates on Sierra Leone&apos;s rising stars.</p>
            </div>
            <div className="w-full max-w-md relative">
               <input type="email" placeholder="Your email address" className="w-full h-16 px-6 rounded-2xl bg-white border border-navy/10 focus:outline-none focus:ring-4 focus:ring-salone-green/10 shadow-sm" />
@@ -104,9 +104,9 @@ export default function ProfilesPage() {
          <div className="max-w-screen-2xl mx-auto px-4 md:px-8 flex justify-between items-center text-[10px] font-bold uppercase tracking-widest text-navy/30">
             <p>© 2024 PROBE SALONE</p>
             <div className="flex gap-8">
-               <a href="/">Home</a>
-               <a href="/profiles">Directory</a>
-               <a href="/nominate">Nominate</a>
+               <Link href="/">Home</Link>
+               <Link href="/profiles">Directory</Link>
+               <Link href="/10-under-25/nominate">Nominate</Link>
             </div>
          </div>
       </footer>

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_editorial_hero_sections",
+  "info": {
+    "displayName": "Hero Section",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "subtitle": { "type": "text" },
+    "ctaText": { "type": "string" },
+    "backgroundImage": { "type": "media", "multiple": false, "allowedTypes": ["images"] }
+  }
+}

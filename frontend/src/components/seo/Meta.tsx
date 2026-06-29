@@ -1,5 +1,3 @@
-import Head from 'next/head'
-
 interface MetaProps {
   title?: string
   description?: string
